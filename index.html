@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Angèl — Assistante IA pour artisans</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <img src="/logo.png" alt="Angèl" class="logo" />
+      <div>
+        <h1>Angèl</h1>
+        <p class="subtitle">Votre assistante IA pour créer devis et explications techniques</p>
+      </div>
+    </header>
+
+    <section class="chatbox">
+      <label for="userInput">Que voulez-vous demander à Angèl ?</label>
+      <textarea id="userInput" placeholder="Ex. : Crée un devis pour nettoyage de toiture 120 m²..." rows="6"></textarea>
+
+      <div class="options">
+        <label><input type="checkbox" id="genImage" /> Générer une image explicative</label>
+        <label><input type="checkbox" id="includePdf" /> Créer une page technique (PDF)</label>
+      </div>
+
+      <div class="actions">
+        <button id="sendBtn">Envoyer</button>
+        <button id="clearBtn" class="ghost">Effacer</button>
+      </div>
+
+      <div id="result" class="result">
+        <h2>Réponse d'Angèl</h2>
+        <div id="textResp" class="textResp">Aucune réponse pour le moment.</div>
+        <div id="imgResp" class="imgResp"></div>
+      </div>
+    </section>
+
+    <footer>
+      <small>Angèl — Prototype autonome • Interface en français • Design sobre</small>
+    </footer>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
